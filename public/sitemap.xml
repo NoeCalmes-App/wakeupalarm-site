@@ -13,14 +13,14 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://wakeupalarm.app/terms</loc>
-    <lastmod>2025-12-30</lastmod>
+    <loc>https://wakeupalarm.app/terms/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://wakeupalarm.app/support</loc>
-    <lastmod>2025-12-30</lastmod>
+    <loc>https://wakeupalarm.app/support/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
