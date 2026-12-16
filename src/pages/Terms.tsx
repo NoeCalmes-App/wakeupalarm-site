@@ -9,7 +9,7 @@ export default function Terms() {
   const content = {
     en: {
       title: 'Terms and Conditions',
-      lastUpdate: 'Last updated: December 15, 2025',
+      lastUpdate: 'Last updated: December 16, 2026',
       sections: [
         {
           title: '1. PREAMBLE',
@@ -93,8 +93,7 @@ export default function Terms() {
         {
           title: '10. SUBSCRIPTIONS',
           paragraphs: [
-            'Certain features are accessible via subscription (monthly, annual or other plan).',
-            'Pricing, renewal and cancellation terms are specified in the General Sales Conditions.'
+            'Certain features are accessible via subscription (monthly, annual or other plan).'
           ]
         },
         {
@@ -157,7 +156,7 @@ export default function Terms() {
     },
     fr: {
       title: 'Conditions générales d\'utilisation',
-      lastUpdate: 'Dernière mise à jour : 15 décembre 2025',
+      lastUpdate: 'Dernière mise à jour : 16 décembre 2026',
       sections: [
         {
           title: '1. PRÉAMBULE',
@@ -241,8 +240,7 @@ export default function Terms() {
         {
           title: '10. ABONNEMENTS',
           paragraphs: [
-            'Certaines fonctionnalités sont accessibles via abonnement (mensuel, annuel ou autre formule).',
-            'Les modalités tarifaires, de renouvellement et de résiliation sont précisées dans les Conditions Générales de Vente.'
+            'Certaines fonctionnalités sont accessibles via abonnement (mensuel, annuel ou autre formule).'
           ]
         },
         {
