@@ -1,6 +1,4 @@
 import { Link } from 'react-router-dom';
-import logoFr from '../assets/logo.svg';
-import logoEn from '../assets/logo.en.svg';
 
 interface FooterProps {
   lang: 'en' | 'fr';
@@ -25,14 +23,13 @@ export default function Footer({ lang }: FooterProps) {
   };
 
   const text = content[lang];
-  const logo = lang === 'en' ? logoEn : logoFr;
 
   return (
-    <footer className="bg-onboarding-background text-onboarding-title py-12 px-6 border-t border-onboarding-border shadow-soft-lg">
+    <footer className="bg-wake-nuit text-onboarding-title py-12 px-6">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-3">
-            <img src={logo} alt="WakeUp Alarme Logo" className="h-8" />
+            <span className="font-titre text-3xl font-semibold text-white">WakeUp <span className="text-wake-bleu">{lang === 'fr' ? 'Alarme' : 'Alarm'}</span></span>
           </div>
           <div className="flex flex-wrap justify-center gap-6 text-sm">
             <Link to="/privacy" className="text-onboarding-subtitle hover:text-onboarding-title transition-colors">
